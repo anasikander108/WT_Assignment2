@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admission Sign-Up Form</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <h1 class="h-name">Name: Anas Abdul Rehman</h1>
+      <h1 class="h-roll">Roll number: 2025266108</h1>
+    </div>
+  </header>
+
+  <section class="hero">
+    <h2>Admission Sign-Up Form</h2>
+    <p>Fill in every field below. All fields are required.</p>
+  </section>
+
+  <main class="container">
+    <form id="admissionForm" class="card" novalidate>
+
+      <div class="field" id="field-fullName">
+        <label for="fullName">Full name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="e.g. Ali Khan">
+        <small class="error" id="error-fullName"></small>
+      </div>
+
+      <div class="field" id="field-rollNumber">
+        <label for="rollNumber">Roll number</label>
+        <input type="text" id="rollNumber" name="rollNumber" placeholder="e.g. 12345">
+        <small class="error" id="error-rollNumber"></small>
+      </div>
+
+      <div class="field" id="field-email">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="e.g. ali@example.com">
+        <small class="error" id="error-email"></small>
+      </div>
+
+      <div class="field" id="field-mobile">
+        <label for="mobile">Mobile number</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="e.g. 03001234567">
+        <small class="error" id="error-mobile"></small>
+      </div>
+
+      <div class="field" id="field-dob">
+        <label for="dob">Date of birth</label>
+        <input type="date" id="dob" name="dob">
+        <small class="error" id="error-dob"></small>
+      </div>
+
+      <div class="field" id="field-course">
+        <label for="course">Course</label>
+        <select id="course" name="course">
+          <option value="">-- Select a course --</option>
+          <option value="BSCS">BS Computer Science</option>
+          <option value="BSSE">BS Software Engineering</option>
+          <option value="BSAI">BS Artificial Intelligence</option>
+          <option value="BSIT">BS Information Technology</option>
+          <option value="BBA">BBA</option>
+        </select>
+        <small class="error" id="error-course"></small>
+      </div>
+
+      <div class="field full" id="field-gender">
+        <fieldset>
+          <legend>Gender</legend>
+          <label class="inline"><input type="radio" name="gender" value="Male"> Male</label>
+          <label class="inline"><input type="radio" name="gender" value="Female"> Female</label>
+          <label class="inline"><input type="radio" name="gender" value="Other"> Other</label>
+        </fieldset>
+        <small class="error" id="error-gender"></small>
+      </div>
+
+      <div class="field full" id="field-interests">
+        <fieldset>
+          <legend>Interests or subjects</legend>
+          <label class="inline"><input type="checkbox" name="interests" value="Web Development"> Web Development</label>
+          <label class="inline"><input type="checkbox" name="interests" value="Artificial Intelligence"> Artificial Intelligence</label>
+          <label class="inline"><input type="checkbox" name="interests" value="Cyber Security"> Cyber Security</label>
+          <label class="inline"><input type="checkbox" name="interests" value="Databases"> Databases</label>
+        </fieldset>
+        <small class="error" id="error-interests"></small>
+      </div>
+
+      <div class="field full" id="field-statement">
+        <label for="statement">Address or statement of purpose</label>
+        <textarea id="statement" name="statement" rows="4" placeholder="At least 20 characters"></textarea>
+        <small class="error" id="error-statement"></small>
+      </div>
+
+      <div class="field" id="field-password">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="At least 8 characters (fake one)">
+        <small class="error" id="error-password"></small>
+      </div>
+
+      <div class="field" id="field-confirmPassword">
+        <label for="confirmPassword">Confirm password</label>
+        <input type="password" id="confirmPassword" name="confirmPassword">
+        <small class="error" id="error-confirmPassword"></small>
+      </div>
+
+      <div class="field full" id="field-terms">
+        <label class="inline"><input type="checkbox" id="terms" name="terms"> I agree to the terms and conditions</label>
+        <small class="error" id="error-terms"></small>
+      </div>
+
+      <div class="buttons full">
+        <button type="submit" id="submitBtn">Submit</button>
+        <button type="reset" id="resetBtn">Reset</button>
+      </div>
+    </form>
+
+    <section id="result" class="result" hidden aria-live="polite">
+      <p id="resultMessage"></p>
+      <pre id="resultJson"></pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
